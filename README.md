@@ -1,8 +1,11 @@
-<h1 align="center">Hi 👋, I'm Maxime Coustabeau</h1>
-<h3 align="center">5th-year student at Epitech Marseille · Full Stack Developer · South of France</h3>
+<a href="https://maximecoustabeau.fr/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaximeCstb/MaximeCstb/main/assets/portfolio-dark.png">
+    <img width="100%" src="https://raw.githubusercontent.com/MaximeCstb/MaximeCstb/main/assets/portfolio-light.png" alt="Maxime Coustabeau, 5th-year student at Epitech and Full Stack Developer, Aix-en-Provence / Marseille. Open to conversations. See my portfolio: maximecoustabeau.fr">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://maximecoustabeau.fr/"><img src="https://img.shields.io/badge/Portfolio-maximecoustabeau.fr-2563EB?style=for-the-badge" alt="Portfolio: maximecoustabeau.fr"></a>
   <a href="https://www.linkedin.com/in/maxime-coustabeau-610959267/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
