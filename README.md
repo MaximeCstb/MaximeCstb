@@ -13,6 +13,8 @@
 
 I'm a developer who likes to start from a real need, talk with the people who will use the tool, and ship something they actually use every day.
 
+I'm aiming for **Full Stack** or **Web3** developer roles.
+
 - 🔧 **Low-level & systems:** C, C++, Unix system programming, shell
 - 🌐 **Full-stack:** React, Next.js, Vue.js, TypeScript, Node.js, NestJS, Express, Prisma, PostgreSQL / MySQL / Supabase
 - 🐳 **DevOps:** Docker, CI/CD — I ran a DevOps module for two classes of 70 students as a teaching assistant
