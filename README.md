@@ -2,6 +2,7 @@
 <h3 align="center">5th-year student at Epitech Marseille · Full Stack Developer · South of France</h3>
 
 <p align="center">
+  <a href="https://maximecoustabeau.fr/"><img src="https://img.shields.io/badge/Portfolio-maximecoustabeau.fr-2563EB?style=for-the-badge" alt="Portfolio: maximecoustabeau.fr"></a>
   <a href="https://www.linkedin.com/in/maxime-coustabeau-610959267/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
